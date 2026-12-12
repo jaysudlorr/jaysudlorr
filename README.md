@@ -48,13 +48,11 @@ class Jay:
   <a href="https://www.roblox.com/games/104761395312874/Lineage-Piece">
     <img src="https://img.shields.io/badge/▶%20Play%20on%20Roblox-Lineage%20Piece-DE5C8E?style=for-the-badge&logo=roblox&logoColor=white" />
   </a>
+  <img src="https://img.shields.io/badge/Visits-30M%2B-F7A8C4?style=for-the-badge&logo=roblox&logoColor=white" />
 </p>
 
-A large-scale multiplayer action game on Roblox, where I work as **Full Stack Developer, UX/UI Designer and Game Designer**.
-
-- ⚙️ **Full Stack** — server & client systems in Luau, from combat logic to data and networking
-- ⚔️ **Game Design** — boss-rush, roguelite, tower modes, questlines and combat systems
-- 🎨 **UX/UI** — designing and building in-game interfaces and reusable UI modules
+A large-scale multiplayer action game on Roblox with **30M+ visits**.
+I work on it as **Full Stack Developer · UX/UI Designer · Game Designer**.
 
 ---
 
