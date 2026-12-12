@@ -83,12 +83,12 @@ I work on it as **Full Stack Developer · UX/UI Designer · Game Designer**.
 ## 🤝 Connect with Me
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-j4ysssss-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   <a href="https://www.instagram.com/jaysudlorr/">
-    <img src="https://img.shields.io/badge/Instagram-jaysudlorr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://line.me/ti/p/~jjbnk24">
-    <img src="https://img.shields.io/badge/LINE-jjbnk24-00C300?style=for-the-badge&logo=line&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINE-00C300?style=for-the-badge&logo=line&logoColor=white" />
   </a>
 </p>
 
