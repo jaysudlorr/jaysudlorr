@@ -54,8 +54,8 @@ I work on it as **Full Stack Developer · UX/UI Designer · Game Designer**.
 
 | | Competition | Result |
 |:-:|---|---|
-| 🥉 | **TOI 22** — Thailand Olympiad in Informatics | **Bronze Medal** |
 | 🥈 | **RTARF Cyber Warrior Contest 2025** — Junior Division (Military Cadets & High School) | **1st Runner-up (Silver Medal)** |
+| 🥉 | **TOI 22** — Thailand Olympiad in Informatics | **Bronze Medal** |
 | 💻 | **TOI 21** — Thailand Olympiad in Informatics | Participant |
 
 ---
