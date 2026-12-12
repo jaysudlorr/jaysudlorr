@@ -4,12 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DE5C8E&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+CU;Competitive+Programmer+%F0%9F%A7%A9;Software+%C2%B7+Data+%C2%B7+AI+%C2%B7+IoT;Always+building+something+new+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=jaysudlorr&label=Profile%20views&color=DE5C8E&style=flat" alt="profile views"/>
 </p>
 
