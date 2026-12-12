@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=DE5C8E&style=flat" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=jaysudlorr&label=Profile%20views&color=DE5C8E&style=flat" alt="profile views"/>
 </p>
 
 ---
@@ -26,7 +26,8 @@ class Jay:
         self.alma_mater = "Suankularb Wittayalai Rangsit"
         self.interests  = ["Software Engineering", "Data Science",
                            "Data Engineering", "AI", "IoT"]
-        self.languages  = ["C", "C++", "Python"]
+        self.languages  = ["C", "C++", "Python", "Luau"]
+        self.building   = "Lineage Piece (Roblox)"
 
     def say_hi(self):
         print("Thanks for dropping by! Let's build something cool together 🚀")
@@ -36,7 +37,24 @@ class Jay:
 - 🏫 Graduated from **Suankularb Wittayalai Rangsit**
 - 🧩 Competitive programmer — loves algorithms and problem solving
 - 🔭 Exploring **Software Engineering, Data Science, Data Engineering, AI** and **IoT**
+- 🎮 Full Stack · UX/UI · Game Design on **[Lineage Piece](https://www.roblox.com/games/104761395312874/Lineage-Piece)**
 - 🔌 Enjoys making hardware come alive with **Arduino**
+
+---
+
+## 🎮 Featured Project — Lineage Piece
+
+<p align="center">
+  <a href="https://www.roblox.com/games/104761395312874/Lineage-Piece">
+    <img src="https://img.shields.io/badge/▶%20Play%20on%20Roblox-Lineage%20Piece-DE5C8E?style=for-the-badge&logo=roblox&logoColor=white" />
+  </a>
+</p>
+
+A large-scale multiplayer action game on Roblox, where I work as **Full Stack Developer, UX/UI Designer and Game Designer**.
+
+- ⚙️ **Full Stack** — server & client systems in Luau, from combat logic to data and networking
+- ⚔️ **Game Design** — boss-rush, roguelite, tower modes, questlines and combat systems
+- 🎨 **UX/UI** — designing and building in-game interfaces and reusable UI modules
 
 ---
 
@@ -53,24 +71,13 @@ class Jay:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode,linux&perline=8" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=DE5C8E&icon_color=F7A8C4&text_color=c9d1d9" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=DE5C8E&text_color=c9d1d9" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,lua,arduino,git,github,vscode,linux&perline=9" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0d1117&ring=DE5C8E&fire=F7A8C4&currStreakLabel=DE5C8E&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&hide_border=true&bg_color=0d1117&color=c9d1d9&line=DE5C8E&point=F7A8C4&area=true&area_color=DE5C8E" width="100%"/>
+  <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white" />
+  <img src="https://img.shields.io/badge/Roblox_Studio-000000?style=flat-square&logo=robloxstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/UX%2FUI_Design-DE5C8E?style=flat-square&logo=figma&logoColor=white" />
 </p>
 
 ---
