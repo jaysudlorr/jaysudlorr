@@ -17,7 +17,6 @@ class Jay:
         self.name       = "Jay"
         self.university = "Chulalongkorn University (CU)"
         self.faculty    = "Computer Engineering and Digital Technology (CEDT)"
-        self.alma_mater = "Suankularb Wittayalai Rangsit"
         self.interests  = ["Software Engineering", "Data Science",
                            "Data Engineering", "AI", "IoT"]
         self.languages  = ["C", "C++", "Python", "Luau"]
