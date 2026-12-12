@@ -14,7 +14,8 @@
 ```python
 class Jay:
     def __init__(self):
-        self.name       = "Jay"
+        self.nickname   = "Jay"
+        self.name       = "Supakorn Phaonate"
         self.university = "Chulalongkorn University (CU)"
         self.faculty    = "Computer Engineering and Digital Technology (CEDT)"
         self.interests  = ["Software Engineering", "Data Science",
