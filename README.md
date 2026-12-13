@@ -21,7 +21,7 @@ class Jay:
         self.interests  = ["Software Engineering", "Data Science",
                            "Data Engineering", "AI", "IoT"]
         self.languages  = ["C", "C++", "Python", "Luau"]
-        self.building   = "Lineage Piece (Roblox)"
+        self.owner_of   = "Lineage Piece (Roblox)"
 
     def say_hi(self):
         print("Thanks for dropping by! Let's build something cool together 🚀")
@@ -31,7 +31,7 @@ class Jay:
 - 🏫 Graduated from **Suankularb Wittayalai Rangsit**
 - 🧩 Competitive programmer — loves algorithms and problem solving
 - 🔭 Exploring **Software Engineering, Data Science, Data Engineering, AI** and **IoT**
-- 🎮 Full Stack · UX/UI · Game Design on **[Lineage Piece](https://www.roblox.com/games/104761395312874/Lineage-Piece)**
+- 🎮 Owner of **[Lineage Piece](https://www.roblox.com/games/104761395312874/Lineage-Piece)** — Full Stack · UX/UI · Game Design
 - 🔌 Enjoys making hardware come alive with **Arduino**
 
 ---
@@ -46,7 +46,7 @@ class Jay:
 </p>
 
 A large-scale multiplayer action game on Roblox with **30M+ visits**.
-I work on it as **Full Stack Developer · UX/UI Designer · Game Designer**.
+I'm the **Owner**, and I work on it as **Full Stack Developer · UX/UI Designer · Game Designer**.
 
 ---
 
